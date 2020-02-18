@@ -1,1 +1,1 @@
-Meeting agenda 1 
+[Meeting agenda 1](https://github.com/abantoo/Boi-Koi/blob/master/CSE327_Meeting_Agenda_1.pdf)
