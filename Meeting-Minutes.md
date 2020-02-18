@@ -1,1 +1,1 @@
-Meeting Minutes
+[Meeting Minutes](https://github.com/abantoo/Boi-Koi/blob/master/CSE327_Meeting_Minutes%20(1).docx)
