@@ -1,1 +1,1 @@
-[[https://github.com/abantoo/Boi-Koi/blob/master/CSE327_SRS.pdf]]
+[SRS](https://github.com/abantoo/Boi-Koi/blob/master/CSE327_SRS.pdf)
