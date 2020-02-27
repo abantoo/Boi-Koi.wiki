@@ -1,1 +1,2 @@
-[Use case scenario](https://github.com/abantoo/Boi-Koi/blob/master/Use%20Cases%20Scenario.docx)
+* [Use case scenario](https://github.com/abantoo/Boi-Koi/blob/master/Use%20Cases%20Scenario.docx)
+* [Use case diagram](https://github.com/abantoo/Boi-Koi/blob/master/UseCase%20diagram%20final%20ed.pdf)
