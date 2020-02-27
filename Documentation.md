@@ -1,7 +1,7 @@
 We've chosen JSdoc as or documentation tool for our project. JSDoc is a documentation generator for JS. It exports documentation in an HTML file. It integrates well with text editors. [For more about JSDoc](https://jsdoc.app/about-getting-started.html) <br/>
 
 Some basic instruction:<br/>
-* Write _/**.../_ to start a jsdoc comment.
+* Write _/**...*/_ to start a jsdoc comment.
 * Write inside _*_ mark to add lines in the comments.
 * to Add type and description about a parmeter write in this format inside comment _@param {type} varname details_  
 * To install jsdoc using **npm**, write in the terminal : **npm install jsdoc**<br/>
