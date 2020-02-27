@@ -1,0 +1,1 @@
+[Use case scenario](https://github.com/abantoo/Boi-Koi/blob/master/Use%20Cases%20Scenario.docx)
