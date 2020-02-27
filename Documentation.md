@@ -5,6 +5,6 @@ Some basic instruction:<br/>
 *To generate documentation, go to the directory where the code is in and write in the terminal: **jsdoc code.js**   
 <br/>
 
-JSdoc will generate an HTML file for the js file that can be found inside **Out** directory.<br/>
+JSdoc will generate an HTML file for the js file that will have the same name as the js file but with HTML extension, and can be found inside **Out** directory.<br/>
 
 *[Example code documentaion by JSDoc](https://github.com/abantoo/Boi-Koi/blob/master/JSDoc_%20Source_%20TestingJSdoc.js.pdf)
