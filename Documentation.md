@@ -12,4 +12,4 @@ JSdoc will generate an HTML file for the js file that will have the same name as
 
 To find more tags of JSDoc, [visit here](https://jsdoc.app/index.html#block-tags)
 
-*[Example code documentaion by JSDoc](https://github.com/abantoo/Boi-Koi/blob/master/JSDoc_%20Source_%20TestingJSdoc.js.pdf)
+* [Example code documentaion by JSDoc](https://github.com/abantoo/Boi-Koi/blob/master/JSDoc_%20Source_%20TestingJSdoc.js.pdf)
