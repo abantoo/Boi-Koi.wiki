@@ -7,7 +7,7 @@ Some basic instruction:<br/>
 * To install jsdoc using **npm**, write in the *terminal* : **npm install jsdoc**<br/>
 * To generate documentation, go to the directory where the code is in and write in the terminal: **jsdoc code.js**   
 <br/>
-* In case there is a problem in linux related to directory, use **jsdoc -d=<directory> code.js**
+* In case there is a problem in linux related to directory, use **jsdoc -d=<directory> code.js**<br/>
 
 JSdoc will generate an HTML file for the js file that will have the same name as the js file but with HTML extension, and can be found inside **Out** directory.<br/>
 
