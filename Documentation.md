@@ -6,7 +6,7 @@ Some basic instruction:<br/>
 * to Add type and description about a parmeter write in this format inside comment *@param {type} varname details*  
 * To install jsdoc using **npm**, write in the *terminal* : **npm install jsdoc**<br/>
 * To generate documentation, go to the directory where the code is in and write in the terminal: **jsdoc code.js**   
-* In case there is a problem in linux related to directory, use **jsdoc -d=<directory> code.js**<br/>
+* In case there is a problem in linux related to directory, use **jsdoc -d=_directory_ code.js**<br/>
 
 JSdoc will generate an HTML file for the js file that will have the same name as the js file but with HTML extension, and can be found inside **Out** directory.<br/>
 
