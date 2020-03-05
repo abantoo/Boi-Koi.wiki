@@ -8,7 +8,7 @@
 </ul>
 <ul>
 
-<strong>Please use <b>K&R and variants: Stroustrup</b> for Brace placement.<strong> 
+Please use <b>K&R and variants: Stroustrup</b> for Brace placement.
 <code>
 class Customer{
     void search(something) { 
