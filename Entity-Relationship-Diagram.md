@@ -1,0 +1,1 @@
+![ER diagram](https://github.com/abantoo/Boi-Koi/blob/master/ER%20diagram.png)
