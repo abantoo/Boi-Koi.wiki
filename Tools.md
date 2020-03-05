@@ -3,4 +3,5 @@ Used tools for this project so far:
 * Slack
 * Trello
 * Miro
-* Google docs
+* Google docs 
+* ERDplus.com for database related stuff.
