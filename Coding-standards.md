@@ -1,5 +1,5 @@
 <h1>We'll be using camelCasing(lowerCamelCase) and PascalCasing(also known as UpperCamelCasing) as writing style.<h1>
-<strong>Please maintain the standards while writing the code:</strong>
+<strong>Please maintain the standards while writing the code:</strong></h1>
 <ul>
 <li> <b>Class</b> names should be <b>nouns</b> in <b>PascalCase</b>. </li> 
 * <b>Methods</b> should be <b>verbs</b> in <b>camelCase</b>.</li>
