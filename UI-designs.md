@@ -18,3 +18,5 @@
 ![](https://github.com/abantoo/Boi-Koi/blob/master/OrderDetailsCompleted.png)
 ![](https://github.com/abantoo/Boi-Koi/blob/master/OrderDetailsCanceled.png)
 ![](https://github.com/abantoo/Boi-Koi/blob/master/OrderDetailsOthers.png)
+* Edit Profile
+![](https://github.com/abantoo/Boi-Koi/blob/master/EditProfile.png)
